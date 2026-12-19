@@ -1,12 +1,13 @@
 #frontend
 streamlit
+pandas 
 
 #agentic ai
+pydantic
 python-dotenv
 langchain
 langchain-core
 langchain-community
-langchain-google-genai
 langgraph
 langchain-groq
 langgraph-checkpoint-sqlite

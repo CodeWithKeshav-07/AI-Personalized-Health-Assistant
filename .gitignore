@@ -8,3 +8,6 @@ faiss_index_hugging_face/
 # Database files
 chatbot.db*
 *.bin
+
+# Streamlit configuration and secrets
+.streamlit/
